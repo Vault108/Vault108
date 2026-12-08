@@ -1,8 +1,7 @@
 ![](https://hit.yhype.me/github/profile?user_id=44564111)
 <div align="center">
 
-![Last Movie](https://widgets.trakt.tv/users/29581ea69b0d763bc8f57ffed54821bf/watched/banner@1x.jpg?type=movie "Last Movie Watched")
-![Last TV show](https://widgets.trakt.tv/users/29581ea69b0d763bc8f57ffed54821bf/watched/banner@1x.jpg?type=episode "Last TV Show Watched")
+
 
 ![Shows Watched](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/Vault108/Vault108/refs/heads/main/assets/stats.json&label=Shows%20Watched&query=shows_watched&style=for-the-badge)
 
